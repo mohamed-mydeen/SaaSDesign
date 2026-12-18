@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS demos (
+ id INTEGER PRIMARY KEY,
+ name TEXT,
+ restaurant TEXT,
+ contact TEXT NOT NULL,
+ created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
